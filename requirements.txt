@@ -1,0 +1,6 @@
+jupyter 
+lab
+scipy
+matplotlib
+sympy
+numpy  
